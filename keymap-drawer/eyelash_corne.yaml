@@ -52,7 +52,7 @@ layers:
   NUM/SYM:
   - {t: '$$mdi:transfer$$', type: trans}
   - '#'
-  - {t: '@', h: \}
+  - {t: '@', h: (NON US BACKSLASH)}
   - {t: '1', h: Sft+\, s: '!'}
   - {t: '-', s: '6'}
   - {t: '[', h: AltGr+E}
@@ -213,6 +213,7 @@ combos:
   k: è
 - p: [14, 15]
   k: à
+  l: [BASE, NAV, FUNC]
 - p: [31, 32]
   k: ç
 - p: [10, 11]
