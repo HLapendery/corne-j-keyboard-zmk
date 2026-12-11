@@ -104,6 +104,7 @@
             key-positions = <14 15>;
             timeout-ms = <40>;
             require-prior-idle-ms = <150>;
+            layers = <0 2 3>;
         };
 
         combo_c_cedilla {
@@ -185,10 +186,10 @@
         num_sym_layer {
             display-name = "NUM/SYM";
             bindings = <
-&trans  &kp FR_HASH       &mt NON_US_BACKSLASH RA(N0)  &mt LS(NON_US_BACKSLASH) FR_AMPERSAND  &kp FR_MINUS       &mt RA(E) FR_LEFT_BRACKET                         &none         &mt RIGHT_BRACKET FR_RIGHT_BRACKET  &kp FR_N7  &kp FR_N8  &kp FR_N9  &kp FR_ASTERISK  &trans
-&trans  &kp FR_SLASH      &kp FR_BACKSLASH             &kp FR_DOUBLE_QUOTES                   &kp FR_UNDERSCORE  &mt LS(SQT) FR_LEFT_PARENTHESIS            &none  &none  &none  &kp FR_RIGHT_PARENTHESIS            &kp FR_N4  &kp FR_N5  &kp FR_N6  &kp FR_PLUS      &trans
-&trans  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)         &kp FR_APOSTROPHE                      &kp FR_EQUAL       &kp FR_LEFT_BRACE                &trans           &none         &kp FR_RIGHT_BRACE                  &kp FR_N1  &kp FR_N2  &kp FR_N3  &kp FR_N0        &trans
-                                                       &trans                                 &trans             &trans                                                          &trans                              &trans     &trans
+&trans  &kp FR_HASH       &mt (NON_US_BACKSLASH) RA(N0)  &mt LS(NON_US_BACKSLASH) FR_AMPERSAND  &kp FR_MINUS       &mt RA(E) FR_LEFT_BRACKET                         &none         &mt RIGHT_BRACKET FR_RIGHT_BRACKET  &kp FR_N7  &kp FR_N8  &kp FR_N9  &kp FR_ASTERISK  &trans
+&trans  &kp FR_SLASH      &kp FR_BACKSLASH               &kp FR_DOUBLE_QUOTES                   &kp FR_UNDERSCORE  &mt LS(SQT) FR_LEFT_PARENTHESIS            &none  &none  &none  &kp FR_RIGHT_PARENTHESIS            &kp FR_N4  &kp FR_N5  &kp FR_N6  &kp FR_PLUS      &trans
+&trans  &kp LEFT_BRACKET  &kp LS(LEFT_BRACKET)           &kp FR_APOSTROPHE                      &kp FR_EQUAL       &kp FR_LEFT_BRACE                &trans           &none         &kp FR_RIGHT_BRACE                  &kp FR_N1  &kp FR_N2  &kp FR_N3  &kp FR_N0        &trans
+                                                         &trans                                 &trans             &trans                                                          &trans                              &trans     &trans
             >;
         };
 
